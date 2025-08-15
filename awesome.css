@@ -1,0 +1,269 @@
+
+:root{
+    --background:navy;
+}
+
+*{
+    margin: 0;
+    font-style: Arial;
+    border:border-box;
+    color: white;
+}
+.navbar{
+    width: 100vw;
+    height: 78px;
+    background-color: var(--background);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+.logo > img{
+    /* background-image: url("Near_You__1_-removebg-preview.png"); */
+    background-size: cover;
+    height: 100px;
+    width: 100px;
+}
+
+.nav-logo{
+    height: 90px;
+    width: 100px;
+}
+
+.border{
+    border:1.5px solid transparent;
+    padding: 5px;
+    border-radius:4px;
+}
+
+.border:hover{
+    border:1.5px solid white;
+}
+
+.add1{
+    color:#CCCCCC;
+    font-size: 0.85rem;
+    margin-left: 10px;
+}
+.add2{
+    font-size: 1rem;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+
+select,input {
+    color: var(--background);
+    height: 45px;
+}
+
+button{
+    background-color: rgb(255, 255, 0);
+    color: var(--background);
+    height: 45px;
+    
+}
+.nav-search{
+    display: flex;
+    align-items: center;
+
+}
+
+.nav-search input{
+    width: 600px;
+    height: 40px;
+}
+
+.nav-search *{
+    border-radius: 4px;
+}
+
+.right .right-select {
+    color:white;
+    background: none;
+    border:none;
+}
+
+.right{
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+
+.first,.cart{
+    display: flex;
+    align-items: center;
+}
+
+.second{
+    margin-top: 10px;
+}
+
+.nav-search:hover{
+    border: 2px solid rgba(255, 81, 0, 0.774);
+    border-radius: 4px;
+}
+
+.panel{
+    width: 100vw;
+    background-color: rgb(7, 7, 46);
+    height: 50px;
+    gap:15px;
+    justify-content: space-evenly;
+}
+
+.panel,.panel-first,.panel-second,.panel-third{
+    display: flex;
+    align-items: center;
+}
+.panel-second{
+    gap:15px;
+    width:60vw;
+}
+
+
+.hero{
+    background-image: url("hero.jpg"); 
+    background-size: cover;
+    width: 100vw;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero-msg{
+    width: 90vw;
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom:25px;
+    border-radius: 10px;
+}
+
+.hero-msg a{
+    background-color:white;
+    color: blue;
+    text-decoration: none;
+}
+
+.box{
+    border:2px solid black;
+    width: 22%;
+    height: 300px;
+    padding-top: 4px;
+    border-radius: 5px;
+    background-color: white;
+    margin-top: 8px;
+}
+
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(0, 0, 0, 0.13);
+}
+.box1-img,.box2-img,.box3-img,.box4-img{
+    width:100%;
+    height: 80%;
+}
+
+.box h2,.box p{
+    color: black;
+    padding-left: 7px;
+
+}
+
+.box1-img{
+    background-image: url("box1-img.jpg");
+}
+.box2-img{
+    background-image: url("box2-img.jpg");
+}
+.box3-img{
+    background-image: url("box3-img.jpg");
+}
+.box4-img{
+    background-image: url("box1-img.jpg");
+}
+
+.image{
+    width:95%;
+    margin-left: 7px;
+    border-radius: 4px;
+}
+
+.foot{
+    width:100vw;
+    background-color: #032141;
+    height: 80vh;
+}
+.foot-up{
+    height:40px;
+    background-color:#032f5f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.foot-bot{
+    background-color:navy;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foot-bot ul li{
+    list-style: none;
+    display: inline;
+}
+.foot-mid{
+    height:80%;
+}
+
+.foot-mid ul li{
+    list-style: none;
+}
+
+.block{
+    width: 23%;
+}
+.mid-img{
+    background-image: url("box1-img.jpg");
+    height: 60px;
+    width: 100%;
+}
+
+.foot-mid .box-up{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-up ul li{
+    padding: 20px;
+}
+
+.box-up ul li:nth-child(1){
+    font-size: large;
+    text-decoration: underline;
+}
+
+.underline-gayab *{
+    text-decoration: none;
+}
+
+.border-new{
+    border: none;
+    padding-bottom: 0px;
+}
+
+.float:hover{
+   cursor: pointer;
+   transform: scale(1.07);
+}

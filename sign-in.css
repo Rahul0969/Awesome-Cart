@@ -1,0 +1,100 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+.login-page{
+    height: 525px;
+    width: 422px;
+    border:2px solid white;
+    border-radius: 6px;
+    /* animation: rotate 4s linear infinite; */
+}
+
+
+body header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image img{
+    height: 100px;
+    width: 120px;
+    padding-left: 120px;
+}
+.enter-value{
+    height: 340px;
+    width: 412px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 14px;
+}
+
+.bar{
+    width: 300px;
+    height: 22px;
+    border-radius: 5px;
+}
+.button1{
+    width: 308px;
+    height: 30px;
+    color: black;
+    background-color: rgb(255, 174, 0);
+    border-radius: 5px;
+    margin-top: 8px;
+}
+
+a{
+    text-decoration: none;
+    color: blue;
+}
+
+.button2{
+    width: 420px;
+    height: 30px;
+    font-weight: bold;
+    border-radius: 5px;
+    background-color: rgb(177, 200, 221);
+}
+
+.button2 >a{
+    color: black;
+}
+
+.button2 > a:visited{
+    color: black;
+}
+
+#new-to{
+    text-align: center;
+}
+
+footer{
+    width: 100vw;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border-top: 2px solid rgba(27, 116, 27, 0.699);
+    background: conic-gradient(
+        from 0deg,
+        red,
+        yellow,
+        green,
+        #00ffff,
+        #ff00ff,
+        red
+
+    );
+    position: fixed;
+    bottom: 0px;
+    left:0px;
+}
+
+.anchors a{
+    padding-left: 80px;
+} 
